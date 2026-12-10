@@ -1,6 +1,5 @@
-# Release notes v1.0
-
+# Release notes
 ## Changes
-- Passwords now need at least 10 characters.
-- Email addresses must contain both "@" and ".".
-- The vowels counter now includes uppercase vowels.
+- Passwords now need at least 10 characters.  
+- Emails must contain both "@" and "." to be valid.  
+- The vowels counter now includes both lowercase and uppercase vowels.
